@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## ORBIT architecture
+- Keep the single-page presentation in src/routes/index.tsx with reusable sections in src/components/orbit; anchors are intentional because the brief requires one continuous page.
+- Keep activity, role and artifact content centralized in src/components/orbit/content.ts so interactive and detailed views remain consistent.
+- Render the UML activity diagram as semantic SVG with react-zoom-pan-pinch for accessible zoom controls and touch navigation; preserve decision guards and feedback paths.
+- Keep all visual colors and typography as semantic tokens in src/styles.css to maintain one coherent mission-control identity.
+- The tracking panel is illustrative only; never connect it to invented live project data.

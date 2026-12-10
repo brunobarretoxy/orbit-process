@@ -1,23 +1,17 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute } from '@tanstack/react-router';
+import { OrbitPage } from '../components/orbit/OrbitPage';
+import coreAsset from '../assets/orbit-core.asset.json';
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
+export const Route = createFileRoute('/')({
+  head: () => ({ meta: [
+    { title: 'ORBIT — Desenvolvimento em movimento contínuo' },
+    { name: 'description', content: 'Conheça o ORBIT: um processo ágil proposto que conecta requisitos, planejamento, desenvolvimento, qualidade e implantação em oito etapas de evolução contínua.' },
+    { property: 'og:title', content: 'ORBIT — Uma missão. Um processo. Entregas contínuas.' },
+    { property: 'og:description', content: 'Oito etapas conectadas em um ciclo contínuo de evolução de software. Explore o processo ORBIT.' },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:image', content: coreAsset.url },
+    { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'twitter:image', content: coreAsset.url },
+  ] }),
+  component: OrbitPage,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
