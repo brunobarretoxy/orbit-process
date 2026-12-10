@@ -42,9 +42,8 @@ npm run build
 npm run build:pages
 ```
 
-O lint completo ainda aponta divergências de formatação Prettier preexistentes
-em vários arquivos e avisos de Fast Refresh; ele não está passando no estado
-atual do projeto.
+O lint apresenta seis avisos de Fast Refresh em componentes de interface
+compartilhados, sem impedir sua execução.
 
 O build padrão mantém a configuração de servidor existente. O build
 para Pages pré-renderiza a página e gera os arquivos publicáveis em
