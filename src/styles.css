@@ -276,3 +276,120 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--turquoise); out
 @media (max-width: 1100px) { .container { width: calc(100% - 64px); }.desktop-nav { gap: 19px; }.header-inner { gap: 20px; }.header-cta { display: none; }.hero-copy h1 { font-size: 45px; }.hero-visual > img { width: 550px; height: 550px; left: -75px; top: -20px; }.label-top { right: -10px; }.hero-indicators > div { gap: 10px; padding-left: 15px; }.activity-grid { grid-template-columns: repeat(2,1fr); }.activity-card h3, .activity-card > p, .activity-practices { min-height: 0; }.management-layout { gap: 30px; }.test-flow { gap: 7px; padding: 18px 10px; }.test-flow > div { gap: 7px; }.test-flow span { padding: 10px 8px; font-size: 8px; }.quality-layout { gap: 50px; }.overview-intro { gap: 35px; } }
 @media (max-width: 760px) { .container { width: calc(100% - 40px); }.site-header { height: 72px; }.desktop-nav { display: none; }.header-inner { justify-content: space-between; }.mobile-toggle { display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid var(--mission-border); color: var(--mission-foreground); width: 36px; height: 36px; border-radius: 5px; }.mobile-toggle svg { width: 19px; }.brand { font-size: 23px; }.brand-symbol svg { width: 28px; height: 28px; }.mobile-nav { display: grid; background: var(--mission); padding: 10px 20px 20px; border-bottom: 1px solid var(--mission-border); box-shadow: var(--shadow-soft); }.mobile-nav a { color: var(--mission-foreground); font-size: 13px; padding: 13px 0; border-bottom: 1px solid var(--mission-border); display: flex; align-items: center; justify-content: space-between; }.hero-section { padding-top: 72px; }.hero-content { grid-template-columns: 1fr; }.hero-copy { padding: 48px 0 10px; }.hero-copy h1 { font-size: clamp(34px, 7.8vw, 49px); letter-spacing: -1.5px; line-height: 1.18; }.hero-badge { font-size: 7px; letter-spacing: 1.1px; }.hero-description { font-size: 13px; max-width: 430px; }.hero-actions { gap: 18px; margin-top: 25px; }.button-primary { font-size: 11px; padding: 14px 17px; gap: 12px; }.button-ghost { font-size: 10px; gap: 6px; }.hero-slogan { font-size: 9px; margin-top: 28px; }.hero-visual { height: 340px; width: 100%; max-width: 420px; margin-inline: auto; }.hero-visual > img { width: 440px; height: 440px; top: -43px; left: calc(50% - 220px); }.label-top { right: 0; top: 55px; }.label-bottom { left: 0; bottom: 44px; }.orbit-label { padding: 10px; font-size: 9px; gap: 8px; }.orbit-label > div > span { font-size: 7px; }.tiny-icon { width: 27px; height: 27px; }.orbit-coordinate { bottom: 12px; right: 0; font-size: 6px; }.hero-indicators { grid-template-columns: repeat(2,1fr); row-gap: 23px; padding: 25px 0; }.hero-indicators > div { padding-left: 16px; }.hero-indicators > div:nth-child(3) { padding-left: 0; border-left: 0; }.hero-indicators strong { font-size: 9px; }.hero-indicators small { font-size: 8px; }.hero-indicators svg { width: 20px; }.indicator-icon { font-size: 20px; }.scroll-hint { padding: 20px 0; font-size: 7px; }.content-section { padding: 57px 0; }.section-heading h2 { font-size: 28px; letter-spacing: -1px; }.section-heading > p { font-size: 12px; }.eyebrow { font-size: 8px; letter-spacing: 1.2px; }.overview-intro { grid-template-columns: 1fr; gap: 22px; }.overview-intro > p { font-size: 12px; }.overview-note { padding-left: 16px; font-size: 11px; }.pillar-grid { grid-template-columns: 1fr; gap: 13px; }.pillar-card { padding: 23px; }.pillar-card h3 { font-size: 15px; margin-top: 15px; }.reference-panel { grid-template-columns: 1fr; padding: 23px 20px 0; }.reference-panel h3 { max-width: none; margin-bottom: 23px; }.reference-items { grid-template-columns: 1fr; gap: 17px; }.reference-items p { margin: 5px 0 0 13px; }.reference-disclaimer { align-items: flex-start; font-size: 9px; }.process-toolbar { flex-direction: column; align-items: flex-start; }.segmented { width: 100%; }.segmented button { flex: 1; justify-content: center; font-size: 9px; padding-inline: 8px; }.journey-panel { padding: 26px 16px 0; }.stage-track { grid-template-columns: repeat(4,1fr); row-gap: 24px; }.stage:nth-child(4):after { display: none; }.stage-node { width: 40px; height: 40px; }.stage-node svg { width: 19px; }.stage:after { top: 20px; left: calc(50% + 24px); width: calc(100% - 48px); }.stage-name { font-size: 8px; }.stage-number { margin-top: 10px; }.cycle-return { font-size: 8px; padding-inline: 0; }.return-line { display: none; }.selected-step { padding-inline: 0; }.selected-step h3 { font-size: 16px; line-height: 1.5; }.selected-step-heading .icon-box { width: 39px; height: 39px; flex-shrink: 0; }.selected-step > p { font-size: 11px; }.step-details { grid-template-columns: 1fr; gap: 20px; }.journey-footer { padding-inline: 0; gap: 13px; align-items: center; }.journey-footer > span { font-size: 8px; line-height: 1.7; }.journey-footer > button { font-size: 9px; white-space: nowrap; }.decision-notes { grid-template-columns: 1fr; gap: 16px; }.activity-grid { grid-template-columns: 1fr; gap: 15px; }.activity-card { padding: 24px; }.activity-card h3 { font-size: 16px; }.activity-card p { font-size: 12px; }.activity-card h4 { font-size: 8px; }.activity-card .tags > span { font-size: 9px; }.roles-grid { grid-template-columns: 1fr; gap: 14px; }.role-card > p { min-height: 0; }.role-card p { font-size: 12px; }.role-action p { font-size: 11px; }.team-note { align-items: flex-start; }.artifact-row { grid-template-columns: 1fr; }.artifact-step { padding: 15px 18px; }.artifact-tags { padding: 16px; gap: 7px; }.artifact-tags > span { font-size: 9px; }.management-layout { grid-template-columns: 1fr; gap: 30px; }.management-item p { font-size: 12px; }.mission-dashboard { padding: 16px 11px; }.dashboard-header > span:first-child { font-size: 11px; }.kanban-columns { gap: 5px; }.kanban-column { padding: 6px; }.kanban-card { padding: 8px 6px; }.kanban-column h4 { font-size: 7px; gap: 3px; }.kanban-card > strong { font-size: 8px; }.quality-layout { grid-template-columns: 1fr; gap: 32px; }.quality-intro { padding-top: 10px; }.quality-intro h3 br { display: none; }.quality-intro h3 { font-size: 22px; }.test-list p { font-size: 11px; }.test-flow { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; padding: 16px; }.test-flow > div { justify-content: space-between; }.test-flow span { font-size: 9px; }.test-flow > div:nth-child(2n) > svg { display: none; }.quality-note { align-items: flex-start; font-size: 9px; }.quality-note svg { flex-shrink: 0; margin-top: 2px; }.deployment-layout { grid-template-columns: 1fr; gap: 24px; }.deployment-steps > div { gap: 14px; padding: 15px; }.deployment-steps p { font-size: 11px; }.deployment-info { padding: 24px; }.monitoring-banner { flex-wrap: wrap; gap: 12px; }.monitoring-banner > p { flex: 1; font-size: 10px; }.monitoring-banner > span { margin-left: 32px; font-size: 7px; }.closing-section h2 { font-size: 43px; }.closing-section .eyebrow { font-size: 6px; }.closing-section p { font-size: 11px; }.site-footer .container { grid-template-columns: 1fr; gap: 22px; }.footer-credit { padding-left: 0; border: 0; }.site-footer p { font-size: 10px; }.diagram-caption { gap: 15px; padding: 15px; font-size: 8px; flex-direction: column; }.uml-viewport { height: 600px !important; }.diagram-controls { top: 95px; right: 12px; }.uml-legend { gap: 13px; font-size: 9px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *:before, *:after { transition: none !important; animation: none !important; } }
+
+.hero-description,
+.section-heading > p,
+.overview-intro > p,
+.pillar-card p,
+.selected-step > p,
+.step-details p,
+.activity-card p,
+.role-card p,
+.management-item p,
+.quality-intro p,
+.test-list p,
+.deployment-steps p,
+.deployment-info li,
+.monitoring-banner > p,
+.closing-section p {
+  font-size: 15px;
+}
+
+.desktop-nav a,
+.mobile-nav a,
+.header-cta,
+.button-primary,
+.button-ghost,
+.overview-note,
+.reference-items p,
+.reference-disclaimer,
+.process-toolbar > span,
+.segmented button,
+.cycle-return,
+.journey-footer > span,
+.journey-footer > button,
+.decision-notes p,
+.team-note,
+.artifact-step > strong,
+.artifact-tags > span,
+.quality-check,
+.test-flow span,
+.quality-note,
+.site-footer p,
+.site-footer .container > a,
+.diagram-caption,
+.uml-legend,
+.diagram-note {
+  font-size: 13px;
+}
+
+.eyebrow,
+.eyebrow > span,
+.hero-badge,
+.hero-slogan,
+.hero-indicators strong,
+.hero-indicators small,
+.stage-number,
+.stage-name,
+.selected-step-heading .eyebrow,
+.step-details h4,
+.activity-card h4,
+.deployment-info h4,
+.role-subtitle,
+.role-action > span,
+.tags > span,
+.activity-card .tags > span,
+.deployment-info .tags > span,
+.management-practices > span,
+.footer-credit > span {
+  font-size: 12px;
+}
+
+.activity-card h3,
+.management-item h3,
+.test-list h3 {
+  font-size: 16px;
+}
+
+.test-flow {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 760px) {
+  .hero-copy {
+    min-width: 0;
+  }
+  .hero-badge {
+    max-width: 100%;
+    line-height: 1.4;
+  }
+  .stage {
+    min-width: 0;
+  }
+  .stage-name {
+    overflow-wrap: anywhere;
+  }
+  .kanban-columns {
+    grid-template-columns: 1fr;
+  }
+  .kanban-column h4,
+  .kanban-card > strong {
+    font-size: 13px;
+  }
+  .kanban-card > div,
+  .kanban-column small,
+  .task-tag,
+  .dashboard-disclaimer {
+    font-size: 11px;
+  }
+  .closing-section .eyebrow {
+    font-size: 11px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-copy h1 {
+    font-size: 28px;
+  }
+}
