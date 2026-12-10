@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { OrbitPage } from '../components/orbit/OrbitPage';
-import coreAsset from '../assets/orbit-core.asset.json';
+import coreAsset from '../assets/orbit-core.png';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
@@ -9,9 +9,9 @@ export const Route = createFileRoute('/')({
     { property: 'og:title', content: 'ORBIT — Uma missão. Um processo. Entregas contínuas.' },
     { property: 'og:description', content: 'Oito etapas conectadas em um ciclo contínuo de evolução de software. Explore o processo ORBIT.' },
     { property: 'og:type', content: 'website' },
-    { property: 'og:image', content: coreAsset.url },
+    { property: 'og:image', content: coreAsset },
     { name: 'twitter:card', content: 'summary_large_image' },
-    { name: 'twitter:image', content: coreAsset.url },
+    { name: 'twitter:image', content: coreAsset },
   ] }),
   component: OrbitPage,
 });
